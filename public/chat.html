@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tư vấn Tuyển sinh · UTC2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/chat.css">
+</head>
+<body>
+
+  <header class="chat-header">
+    <button class="btn-back" onclick="history.back()">← Trang chủ</button>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">🎓</div>
+      <div class="logo-text"><strong>Trợ lý Tuyển sinh UTC2</strong></div>
+    </a>
+    <button class="btn-login" onclick="alert('Tính năng đăng nhập sẽ sớm ra mắt!')">Đăng nhập</button>
+  </header>
+
+  <div class="chat-body">
+    <div class="chat-scroll-wrap" id="chatScrollWrap">
+      <div class="chat-inner">
+
+        <div class="chat-welcome" id="chatWelcome">
+          <h1 id="greetingText">Xin chào 👋</h1>
+          <p class="sub">Mình có thể giúp gì cho bạn?</p>
+          <div class="suggest-chips" id="suggestChips"></div>
+        </div>
+
+        <div class="messages-area" id="messagesArea"></div>
+      </div>
+    </div>
+
+    <div class="chat-input-bar">
+      <div class="chat-input-inner">
+        <div class="input-row">
+          <div class="input-wrap">
+            <textarea id="msgInput" rows="1"
+              placeholder="Bạn muốn hỏi gì?"
+              onkeydown="handleKey(event)"></textarea>
+            <button class="btn-mic">🎙️</button>
+          </div>
+          <button class="btn-send" id="sendBtn" onclick="sendMsg()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/chat.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', initChatPage);
+  </script>
+</body>
+</html>
